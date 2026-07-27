@@ -56,7 +56,6 @@ def create_deck():
     slide1 = prs.slides.add_slide(blank_slide_layout)
     set_slide_background(slide1, DARK_GREEN)
 
-    # Embed Official Logo
     logo_path = os.path.join("public", "images", "hikma_hub_logo.png")
     if os.path.exists(logo_path):
         slide1.shapes.add_picture(logo_path, Inches(1.2), Inches(1.0), height=Inches(1.2))
@@ -383,10 +382,10 @@ def create_deck():
     r1_specs = [
         ("Floor Area", "450 sq.ft. (Dimensions: ~22.5' x 20')"),
         ("Target Occupancy", "1 - 5 Persons (Instructors, Panel, Crew)"),
-        ("Key Equipment", "3x 4K Studio Cameras, Teleprompter, Dimmable Softboxes, RGB Backlights, Green Screen Roll"),
+        ("Key Equipment", "Core Cameras, Teleprompter, Dimmable Softboxes, RGB Backlights, Green Screen Roll"),
+        ("Upgrade Plan", "High-end cameras & advanced gear to be upgraded later InshaAllah"),
         ("Acoustics", "Double-wall acoustic dampening, NRC > 0.85 timber slat paneling"),
-        ("Lighting Setup", "5-point LED Grid (Key, Fill, Hair, Background, Accent)"),
-        ("HVAC Requirement", "Silent ducted AC system (< 25 dB ambient noise)")
+        ("Lighting Setup", "5-point LED Grid (Key, Fill, Hair, Background, Accent)")
     ]
     for k, v in r1_specs:
         p_s = r1_tf.add_paragraph()
@@ -473,7 +472,7 @@ def create_deck():
     # --- SLIDE 10: FUNDING ALLOCATION ---
     slide10 = prs.slides.add_slide(blank_slide_layout)
     set_slide_background(slide10, LIGHT_BG)
-    add_header(slide10, "9. Capital Requirement — ₹20 Lakhs Total")
+    add_header(slide10, "9. Capital Allocation — ₹20 Lakhs Total Breakdown")
 
     f1_card = slide10.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(0.8), Inches(1.5), Inches(5.6), Inches(5.2))
     f1_card.fill.solid()
@@ -486,25 +485,24 @@ def create_deck():
     f1_tf.margin_top = Inches(0.4)
 
     p = f1_tf.paragraphs[0]
-    p.text = "₹10 LAKHS"
+    p.text = "₹15 LAKHS"
     p.font.size = Pt(28)
     p.font.bold = True
     p.font.color.rgb = DARK_GREEN
 
     p_sub = f1_tf.add_paragraph()
-    p_sub.text = "STUDIO INFRASTRUCTURE & CAPEX"
-    p_sub.font.size = Pt(14)
+    p_sub.text = "STUDIO INFRASTRUCTURE & CAPEX (INITIAL PHASE)"
+    p_sub.font.size = Pt(13)
     p_sub.font.bold = True
     p_sub.font.color.rgb = GOLD
     p_sub.space_before = Pt(4)
 
     f1_items = [
-        "Professional 4K Cameras & Teleprompter",
-        "Audio Setup & Wireless Mics",
-        "Studio Grid Lighting & Backdrops",
-        "High-Performance Editing Workstations",
-        "Production Accessories & Storage NAS",
-        "Acoustic Treatment, Furnishing & Branding"
+        "Initial Studio Setup, Furnishing & Acoustic Paneling",
+        "Studio Grid Lighting & Background Setup",
+        "Editing Workstations, Audio Console & NAS Storage",
+        "Core Camera & Audio Microphones Setup",
+        "Note: Additional cameras & gear upgraded later InshaAllah"
     ]
     for item in f1_items:
         p_i = f1_tf.add_paragraph()
@@ -524,25 +522,23 @@ def create_deck():
     f2_tf.margin_top = Inches(0.4)
 
     p = f2_tf.paragraphs[0]
-    p.text = "₹10 LAKHS"
+    p.text = "₹5 LAKHS"
     p.font.size = Pt(28)
     p.font.bold = True
     p.font.color.rgb = GOLD
 
     p_sub2 = f2_tf.add_paragraph()
-    p_sub2.text = "ORGANIZATIONAL GROWTH CAPITAL (20-MO RUNWAY)"
-    p_sub2.font.size = Pt(14)
+    p_sub2.text = "ORGANIZATIONAL GROWTH CAPITAL (SEED RUNWAY)"
+    p_sub2.font.size = Pt(13)
     p_sub2.font.bold = True
     p_sub2.font.color.rgb = DARK_GREEN
     p_sub2.space_before = Pt(4)
 
     f2_items = [
-        "Teacher Support & Monthly Stipends",
-        "Operations & Administrative Management",
-        "Hikma Hub Mobile App & LMS Development",
-        "Technology & System Automation",
-        "Marketing, Outreach & Community Building",
-        "Capacity Building Programs"
+        "Seed Support for Hikma Hub Mobile App & LMS",
+        "Initial Teacher Support & Operations",
+        "Systems, Automation & Community Building",
+        "Note: Remaining growth funds arranged from course & publication revenue InshaAllah"
     ]
     for item in f2_items:
         p_i = f2_tf.add_paragraph()
@@ -581,11 +577,11 @@ def create_deck():
     p_rev_total.space_before = Pt(4)
 
     rev_streams = [
-        ("1. Premium Diploma Subscriptions", "1,500 Paid Students @ ₹500/mo = ₹7,50,000/mo"),
-        ("   • Free Tier (75%): 4,500 students", "Expanded Dawah reach with basic access"),
-        ("   • Paid Diploma (25%): 1,500 students", "Structured certification, LMS & mentorship"),
-        ("2. Media & YouTube Monetization", "Digital ad revenue & series sponsorships = ₹1,00,000/mo"),
-        ("3. Studio Rental / External Shoots", "Off-peak studio rental to partner orgs = ₹50,000/mo")
+        ("1. Paid Diploma Subscriptions", "1,500 Paid Students @ ₹500/mo = ₹7,50,000/mo"),
+        ("   • Free Dawah Tier (75%): 4,500 students", "Expanded community reach"),
+        ("   • Paid Certificate Tier (25%): 1,500 students", "Structured mentorship & LMS"),
+        ("2. Publications & Local Print Media", "Workbooks & guides (300-400 copies @ ₹150 avg = ~₹52,500/mo)"),
+        ("3. Studio Services & External Rentals", "Off-peak studio rental to partners = ~₹47,500/mo")
     ]
     for title, desc in rev_streams:
         p_t = rtf.add_paragraph()

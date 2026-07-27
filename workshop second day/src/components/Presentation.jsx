@@ -456,33 +456,36 @@ export default function Presentation({ onClose }) {
       )
     },
 
-    // Slide 10: Funding Requirement
+    // Slide 10: Capital Requirement
     {
       id: 'funding',
       title: '9. Capital Allocation — ₹20 Lakhs Breakdown',
       content: (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="bg-slate-900/90 border-2 border-emerald-500/50 p-6 rounded-2xl shadow-xl">
-            <div className="text-3xl font-extrabold text-emerald-400 mb-1">₹10 LAKHS</div>
-            <div className="text-xs font-bold text-amber-400 uppercase tracking-wide mb-4">Studio Infrastructure & Capex</div>
+            <div className="text-3xl font-extrabold text-emerald-400 mb-1">₹15 LAKHS</div>
+            <div className="text-xs font-bold text-amber-400 uppercase tracking-wide mb-4">Studio Infrastructure & Capex (Initial Phase)</div>
             <div className="space-y-2.5 text-xs md:text-sm text-slate-300">
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Professional 4K Cameras & Teleprompter</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Multi-channel Audio & Wireless Lavalier Mics</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Studio Grid Lighting & Green Screen Backdrops</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Editing Workstations & Storage NAS</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Acoustic Panel Treatment & Studio Furnishing</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Initial Studio Setup, Furnishing & Acoustic Paneling</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Dimmable Studio Grid Lighting & Backdrops</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Editing Workstations, Audio Mixing & NAS Storage</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Core Camera & Audio Microphones Setup</div>
+              <div className="p-2.5 bg-emerald-950/60 border border-emerald-500/30 rounded-lg text-emerald-300 font-semibold text-xs">
+                💡 Note: Additional high-end cameras & advanced gear will be upgraded later InshaAllah as course revenue expands.
+              </div>
             </div>
           </div>
 
           <div className="bg-slate-900/90 border-2 border-amber-500/50 p-6 rounded-2xl shadow-xl">
-            <div className="text-3xl font-extrabold text-amber-400 mb-1">₹10 LAKHS</div>
-            <div className="text-xs font-bold text-emerald-400 uppercase tracking-wide mb-4">Organizational Growth Capital (20-Mo Runway)</div>
+            <div className="text-3xl font-extrabold text-amber-400 mb-1">₹5 LAKHS</div>
+            <div className="text-xs font-bold text-emerald-400 uppercase tracking-wide mb-4">Organizational Growth Capital (20-Mo Seed Runway)</div>
             <div className="space-y-2.5 text-xs md:text-sm text-slate-300">
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Teacher Support & Monthly Stipends</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Operations & Administration Expenses</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Hikma Hub Mobile App & LMS Development</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Technology, Systems & Automation</div>
-              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Marketing, Outreach & Community Programs</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Seed Support for Hikma Hub Mobile App & LMS</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Initial Teacher Support & Admin Operations</div>
+              <div className="flex items-center gap-2 p-2 bg-slate-800/60 rounded-lg">✓ Systems, Automation & Community Outreach</div>
+              <div className="p-2.5 bg-amber-950/60 border border-amber-500/30 rounded-lg text-amber-300 font-semibold text-xs">
+                💡 Note: Remaining operational and growth funds will be self-arranged directly from course enrollment revenues and publication sales InshaAllah.
+              </div>
             </div>
           </div>
         </div>
@@ -506,15 +509,24 @@ export default function Presentation({ onClose }) {
               <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700">
                 <div className="font-bold text-white mb-1">1. Paid Diploma Subscriptions: ₹7,50,000/mo</div>
                 <div className="text-slate-400 text-xs">
-                  • Total Target Students: 6,000<br/>
-                  • Free Tier (75%): 4,500 students (Expanded Dawah reach)<br/>
+                  • Total Target Students: 6,000 enrolled<br/>
+                  • Free Dawah Tier (75%): 4,500 students (Expanded community reach)<br/>
                   • Paid Certificate Tier (25%): 1,500 students @ ₹500/mo
                 </div>
               </div>
 
               <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700">
-                <div className="font-bold text-white mb-1">2. Digital Media Monetization: ₹1,00,000/mo</div>
-                <div className="text-slate-400 text-xs">YouTube ad revenue, sponsored series, and digital publications.</div>
+                <div className="font-bold text-white mb-1">2. Publications & Local Print Media: ~₹52,500/mo</div>
+                <div className="text-slate-400 text-xs">
+                  Local production & supply of physical workbooks, textbooks, and Islamic educational guides (300 to 400 copies @ ₹150 average rate per copy).
+                </div>
+              </div>
+
+              <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700">
+                <div className="font-bold text-white mb-1">3. Studio Services & External Rentals: ~₹47,500/mo</div>
+                <div className="text-slate-400 text-xs">
+                  Off-peak studio recording & editing facilities provided to partner educational organizations.
+                </div>
               </div>
             </div>
           </div>
