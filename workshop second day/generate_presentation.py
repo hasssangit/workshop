@@ -577,11 +577,10 @@ def create_deck():
     p_rev_total.space_before = Pt(4)
 
     rev_streams = [
-        ("1. Paid Diploma Subscriptions", "1,500 Paid Students @ ₹500/mo = ₹7,50,000/mo"),
-        ("   • Free Dawah Tier (75%): 4,500 students", "Expanded community reach"),
-        ("   • Paid Certificate Tier (25%): 1,500 students", "Structured mentorship & LMS"),
-        ("2. Publications & Local Print Media", "Workbooks & guides (300-400 copies @ ₹150 avg = ~₹52,500/mo)"),
-        ("3. Studio Services & External Rentals", "Off-peak studio rental to partners = ~₹47,500/mo")
+        ("1. Paid Diploma Subscriptions", "1,600 Paid Students @ ₹500/mo = ₹8,00,000/mo"),
+        ("   • Free Dawah Tier (73.3%): 4,400 students", "Expanded community reach"),
+        ("   • Paid Certificate Tier (26.7%): 1,600 students", "Structured mentorship & LMS"),
+        ("2. Publications & Local Print Media", "Workbooks & guides (300-400 copies @ ₹150 avg = ~₹50,000/mo)")
     ]
     for title, desc in rev_streams:
         p_t = rtf.add_paragraph()
@@ -589,13 +588,13 @@ def create_deck():
         p_t.font.size = Pt(13)
         p_t.font.bold = True
         p_t.font.color.rgb = DARK_TEXT
-        p_t.space_before = Pt(8)
+        p_t.space_before = Pt(10)
 
         p_d = rtf.add_paragraph()
         p_d.text = f"  {desc}"
         p_d.font.size = Pt(12)
         p_d.font.color.rgb = GRAY_TEXT
-        p_d.space_before = Pt(1)
+        p_d.space_before = Pt(2)
 
     exp_box = slide11.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(6.8), Inches(1.5), Inches(5.7), Inches(5.2))
     exp_box.fill.solid()

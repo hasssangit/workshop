@@ -505,27 +505,20 @@ export default function Presentation({ onClose }) {
             </div>
             <div className="text-3xl font-black text-amber-400 mb-4">₹8,50,000 / mo</div>
 
-            <div className="space-y-3 text-xs md:text-sm">
-              <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700">
-                <div className="font-bold text-white mb-1">1. Paid Diploma Subscriptions: ₹7,50,000/mo</div>
-                <div className="text-slate-400 text-xs">
+            <div className="space-y-4 text-xs md:text-sm">
+              <div className="p-3.5 bg-slate-800/60 rounded-xl border border-slate-700">
+                <div className="font-bold text-white text-sm mb-1">1. Paid Diploma Subscriptions: ₹8,00,000/mo</div>
+                <div className="text-slate-400 text-xs leading-relaxed">
                   • Total Target Students: 6,000 enrolled<br/>
-                  • Free Dawah Tier (75%): 4,500 students (Expanded community reach)<br/>
-                  • Paid Certificate Tier (25%): 1,500 students @ ₹500/mo
+                  • Free Dawah Tier (73.3%): 4,400 students (Expanded community reach)<br/>
+                  • Paid Certificate Tier (26.7%): 1,600 students @ ₹500/mo
                 </div>
               </div>
 
-              <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700">
-                <div className="font-bold text-white mb-1">2. Publications & Local Print Media: ~₹52,500/mo</div>
-                <div className="text-slate-400 text-xs">
+              <div className="p-3.5 bg-slate-800/60 rounded-xl border border-slate-700">
+                <div className="font-bold text-white text-sm mb-1">2. Publications & Local Print Media: ~₹50,000/mo</div>
+                <div className="text-slate-400 text-xs leading-relaxed">
                   Local production & supply of physical workbooks, textbooks, and Islamic educational guides (300 to 400 copies @ ₹150 average rate per copy).
-                </div>
-              </div>
-
-              <div className="p-3 bg-slate-800/60 rounded-xl border border-slate-700">
-                <div className="font-bold text-white mb-1">3. Studio Services & External Rentals: ~₹47,500/mo</div>
-                <div className="text-slate-400 text-xs">
-                  Off-peak studio recording & editing facilities provided to partner educational organizations.
                 </div>
               </div>
             </div>
